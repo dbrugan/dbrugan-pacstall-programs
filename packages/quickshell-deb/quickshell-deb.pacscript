@@ -1,4 +1,5 @@
 pkgname="quickshell-deb"
+gives="quickshell"
 pkgver="0.3.2"
 pkgrel="1"
 pkgdesc="Flexible toolkit for making desktop shells with QtQuick (prebuilt deb)"
@@ -8,7 +9,6 @@ arch=("amd64")
 license=("LGPL-3.0-or-later")
 
 conflicts=("quickshell" "quickshell-git")
-provides=("quickshell")
 
 depends=(
   "libqt6core6t64"

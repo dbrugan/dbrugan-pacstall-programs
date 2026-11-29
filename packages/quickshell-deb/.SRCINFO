@@ -1,4 +1,5 @@
 pkgbase = quickshell-deb
+	gives = quickshell
 	pkgver = 0.3.2
 	pkgrel = 1
 	pkgdesc = Flexible toolkit for making desktop shells with QtQuick (prebuilt deb)
@@ -30,7 +31,6 @@ pkgbase = quickshell-deb
 	depends = libglib2.0-0t64
 	conflicts = quickshell
 	conflicts = quickshell-git
-	provides = quickshell
 	license = LGPL-3.0-or-later
 	maintainer = dbrugan <dbrugan@protonmail.com>
 	source = https://github.com/dbrugan/dbrugan-pacstall-programs/releases/download/quickshell-0.3.2/quickshell_0.3.2-pacstall1_amd64.deb
