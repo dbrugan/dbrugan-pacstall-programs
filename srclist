@@ -242,30 +242,26 @@ pkgbase = gpu-screen-recorder-ui-deb
 
 pkgname = gpu-screen-recorder-ui-deb
 ---
-pkgbase = hyprland-preview-share-picker
-	pkgver = 0.3.0
+pkgbase = hyprland-preview-share-picker-deb
+	gives = hyprland-preview-share-picker
+	pkgver = 0.3.1
 	pkgrel = 1
-	pkgdesc = An alternative share picker for hyprland with window and monitor previews
+	pkgdesc = An alternative share picker for hyprland with window and monitor previews (prebuilt deb)
 	url = https://github.com/WhySoBad/hyprland-preview-share-picker
 	arch = amd64
 	depends = libgtk-4-1
 	depends = libgtk4-layer-shell0
 	depends = libwayland-client0
-	makedepends = cargo
-	makedepends = git
-	makedepends = pkg-config
-	makedepends = libgtk-4-dev
-	makedepends = libgtk4-layer-shell-dev
-	makedepends = libwayland-dev
+	depends = libc6>=2.39
 	suggests = hyprland
 	suggests = xdg-desktop-portal-hyprland
 	suggests = slurp
 	license = MIT
 	maintainer = dbrugan <dbrugan@protonmail.com>
-	source = git+https://github.com/WhySoBad/hyprland-preview-share-picker.git#commit=7e11349d3f6ecae75b42be73d6a258503656cc8f
-	sha256sums = SKIP
+	source = https://github.com/dbrugan/dbrugan-pacstall-programs/releases/download/hyprland-preview-share-picker-0.3.1/hyprland-preview-share-picker_0.3.1-pacstall1_amd64.deb
+	sha256sums = ba6e0f89d375509f95935f12125b02649e182523eb746e6da710e8c16575f8a4
 
-pkgname = hyprland-preview-share-picker
+pkgname = hyprland-preview-share-picker-deb
 ---
 pkgbase = lazydocker-bin
 	gives = lazydocker
